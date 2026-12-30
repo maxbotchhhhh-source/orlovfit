@@ -1,0 +1,15 @@
+{
+  "name": "orlov-fitness",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Сайт фитнес-тренера Максима Орлова: React + Vite + TypeScript, Node.js + Express, PostgreSQL",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client && npm run build -w server",
+    "start": "npm run start -w server",
+    "db:install": "npm run db:install -w server",
+    "user:create": "npm run user:create -w server --"
+  }
+}
